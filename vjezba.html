@@ -1,0 +1,182 @@
+<!doctype html><html lang="sr-Latn-ME"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Slobodan termin</title><style>:root{color-scheme:light;--ink:#193d36;--green:#16584b;--muted:#4e675e;--line:#d4dfd6;--paper:#f6f7f1;font:16px/1.45 'Segoe UI',Arial,sans-serif;color:var(--ink);background:var(--paper)}*{box-sizing:border-box}body{margin:0}button,input,select,textarea{font:inherit}button{cursor:pointer}button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid #b56a23;outline-offset:3px}[hidden]{display:none!important}.wrap{width:min(1120px,calc(100% - 64px));margin:auto}header{background:#153f38;color:#fff}.bar{height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;gap:11px;align-items:center;font:bold 25px Georgia,serif}.mark{border:1px solid #91b5a7;border-radius:50%;width:35px;height:35px;display:grid;place-content:center;color:#dceac2;font:30px Georgia}nav{display:flex;gap:20px;height:100%}nav button{border:0;border-bottom:3px solid transparent;background:transparent;color:#cdded5;padding:4px 4px 0}nav button[aria-current]{color:white;border-bottom-color:#d5be89}main{min-height:calc(100vh - 147px)}.intro,.summary,.bill,.actions,.foot{display:flex;align-items:center;justify-content:space-between;gap:20px}.intro{padding:37px 0 27px}.intro p,.unit p,.summary p,.panel p,.foot{color:var(--muted)}h1,h2,h3{font-family:Georgia,serif;font-weight:normal;line-height:1.1;letter-spacing:-.04em;margin:0}h1{font-size:clamp(38px,4.9vw,62px)}h2{font-size:34px}h3{font-size:25px}small{display:block;font-size:12px;text-transform:uppercase;letter-spacing:.14em;font-weight:bold;color:var(--green);margin-bottom:8px}.intro p{margin:8px 0}.query{width:300px;border-left:2px solid #b79866;padding-left:20px}.query blockquote{margin:0 0 6px;font:italic 18px/1.35 Georgia}.link{color:var(--green);font-weight:bold;background:none;border:0;padding:3px 0;text-decoration:underline;text-underline-offset:4px;font-size:14px}.filters,.unit,.panel{background:#fff;border:1px solid var(--line);border-radius:12px}.filters{display:grid;grid-template-columns:1fr 1.1fr 1.1fr .7fr auto;align-items:end;padding:19px;gap:12px}label{display:grid;font-size:14px;font-weight:600;gap:6px}input,select,textarea{border:1px solid #aabdb3;border-radius:6px;background:white;min-width:0;width:100%;padding:10px;color:var(--ink);font-weight:400}.primary,.outline{border-radius:7px;padding:11px 17px;font-size:15px;line-height:1.35;font-weight:650}.primary{border:1px solid var(--green);background:var(--green);color:white}.outline{border:1px solid #afc4b8;color:var(--green);background:#fff}.primary:hover{background:#10483d}.outline:hover{background:#eff4ed}.summary{padding:26px 0 12px;align-items:end}.summary p,.unit p{margin:4px 0;font-size:14px}.unit{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(136px,.85fr) auto auto;gap:20px;align-items:center;margin:8px 0;padding:18px 20px}.availability{max-width:200px}.availability span,.price span{font-size:13px;color:var(--muted)}.bars{display:flex;gap:4px;margin-top:5px}.bars i{height:7px;background:#83ad93;border-radius:3px;flex:1}.price{text-align:right}.price strong,.bill strong{display:block;font-size:25px}.ledger{grid-template-columns:1fr auto auto}.empty,.status{padding:14px;border-radius:7px;background:#e4eedf;border:1px solid #bed0c0;margin:14px 0}.error{grid-column:1/-1;color:#922f26;margin:0}.foot{padding:18px 0;margin-top:24px;border-top:1px solid var(--line);font-size:13px}.foot div{display:flex;gap:14px;flex-wrap:wrap}.panel{width:min(500px,95vw);max-height:90vh;padding:22px 25px;color:var(--ink);box-shadow:0 20px 50px #123b3022}.panel::backdrop{background:#103c3275}.close{float:right;font-size:27px;line-height:1;background:none;border:0;color:var(--ink)}.bill{border-block:1px solid var(--line);padding:12px 0;margin:14px 0}.panel p{margin:7px 0 13px;font-size:14px}.panel .outline{margin:8px 0}.panel form{margin-top:12px}.panel form button{width:100%}#copy-result{font-size:13px;margin-left:7px}.panel textarea{resize:vertical}.save-warning{color:#783f1b;margin:12px 0}
+@media(max-width:900px){.filters{grid-template-columns:repeat(3,minmax(0,1fr))}.availability{display:none}.unit{grid-template-columns:1fr auto auto}}@media(max-width:650px){.wrap{width:calc(100% - 24px)}.brand{font-size:19px;gap:6px}.mark{width:26px;height:26px;font-size:22px}.bar{height:61px;gap:6px}nav{gap:8px}nav button{font-size:13px}.intro{display:block;padding:24px 0 15px}.query{margin-top:14px;width:100%}.filters{grid-template-columns:repeat(2,minmax(0,1fr));padding:13px}.filters .primary{grid-column:1/-1}.unit{grid-template-columns:1fr auto;gap:10px}.unit button{grid-column:1/-1}.summary,.foot{display:block}.ledger{grid-template-columns:1fr}.foot div{margin-top:8px}.summary h2{font-size:28px}}</style></head><body><header><div class="wrap bar"><div class="brand"><span class="mark" aria-hidden="true">≋</span>Slobodan termin</div><nav aria-label="Navigacija"><button id="search-tab" aria-current="page">Pretraga</button><button id="ledger-tab">Rezervacije</button></nav></div></header>
+<main class="wrap"><p id="memory-warning" class="save-warning" hidden></p><p id="notice" class="status" role="status" hidden></p><section id="search"><div class="intro"><div><small>Direktni upiti</small><h1>Pronađi smještaj</h1><p>Provjeri slobodne jedinice za cijeli boravak.</p></div><aside class="query"><small>Primjer upita gosta</small><blockquote>„Imate li nešto u Kotoru od 10. do 15. jula za četiri osobe?”</blockquote><button class="link" id="example">Učitaj primjer</button></aside></div>
+<form class="filters" id="filters"><label>Mjesto<select id="city"><option>Kotor</option><option>Budva</option><option>Tivat</option><option value="">Sva mjesta</option></select></label><label>Dolazak<input id="arrival" value="2027-07-10" type="date" required></label><label>Odlazak<input id="departure" value="2027-07-15" type="date" required></label><label>Broj gostiju<input id="guests" type="number" value="4" min="1" max="30" required></label><button class="primary">Pretraži</button><p id="invalid" class="error" role="alert" hidden>Provjeri datume i broj gostiju. Odlazak mora biti poslije dolaska.</p></form>
+<div id="results" aria-live="polite"></div></section><section id="bookings" hidden><div class="intro"><div><small>Evidencija boravaka</small><h1>Rezervacije</h1><p>Potvrđeni boravci za sve jedinice.</p></div></div><div id="ledger"></div></section></main>
+<footer class="wrap foot"><span>Slobodan termin · Ogledni podaci</span><div><button class="link" id="restore">Vrati početne demo podatke</button><button class="link" id="download">Preuzmi aplikaciju</button></div></footer>
+<dialog id="modal" class="panel" aria-label="Ponuda za gosta"><button type="button" id="close" class="close" aria-label="Zatvori ponudu">×</button><div id="detail"></div></dialog><dialog id="reset-dialog" class="panel" aria-label="Vrati početne demo podatke"><h2>Vrati početno stanje?</h2><p>Ovim brišeš rezervacije koje si dodao u ovoj demonstraciji.</p><div class="actions"><button class="outline" id="keep">Odustani</button><button class="primary" id="reset">Vrati podatke</button></div></dialog><script>
+'use strict';
+const data={
+  "units": [
+    {
+      "id": "maslina",
+      "name": "Apartman Maslina",
+      "city": "Kotor",
+      "area": "Prčanj",
+      "capacity": 4,
+      "rate": 95
+    },
+    {
+      "id": "boka",
+      "name": "Terasa Boke",
+      "city": "Kotor",
+      "area": "Dobrota",
+      "capacity": 5,
+      "rate": 120
+    },
+    {
+      "id": "mul",
+      "name": "Kuća na Mulu",
+      "city": "Kotor",
+      "area": "Muo",
+      "capacity": 6,
+      "rate": 150
+    },
+    {
+      "id": "studio",
+      "name": "Studio Kampana",
+      "city": "Kotor",
+      "area": "Stari grad",
+      "capacity": 2,
+      "rate": 65
+    },
+    {
+      "id": "budva",
+      "name": "Apartman Mandarina",
+      "city": "Budva",
+      "area": "Podmaine",
+      "capacity": 4,
+      "rate": 105
+    },
+    {
+      "id": "tivat",
+      "name": "Kuća Kalimanj",
+      "city": "Tivat",
+      "area": "Kalimanj",
+      "capacity": 6,
+      "rate": 135
+    }
+  ],
+  "seed": [
+    {
+      "unit": "maslina",
+      "arrival": "2027-07-06",
+      "departure": "2027-07-10",
+      "guest": "Demo gost A",
+      "guests": 2
+    },
+    {
+      "unit": "mul",
+      "arrival": "2027-07-12",
+      "departure": "2027-07-17",
+      "guest": "Demo gost B",
+      "guests": 4
+    },
+    {
+      "unit": "boka",
+      "arrival": "2027-07-15",
+      "departure": "2027-07-18",
+      "guest": "Demo gost C",
+      "guests": 3
+    }
+  ],
+  "example": {
+    "city": "Kotor",
+    "arrival": "2027-07-10",
+    "departure": "2027-07-15",
+    "guests": 4
+  }
+};
+function createModel(data){
+  const {units,example,seed}=data;
+  const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const nights=q=>(Date.parse(q.departure+'T00:00:00Z')-Date.parse(q.arrival+'T00:00:00Z'))/86400000;
+  const validDate=s=>{if(typeof s!=='string'||!/^\d{4}-\d{2}-\d{2}$/.test(s))return false;const date=new Date(s+'T00:00:00Z');return Number.isFinite(date.getTime())&&date.toISOString().slice(0,10)===s;};
+  const valid=q=>q&&validDate(q.arrival)&&validDate(q.departure)&&q.arrival<q.departure&&Number.isInteger(q.guests)&&q.guests>0&&q.guests<=30;
+  const overlaps=(a,b)=>a.arrival<b.departure&&b.arrival<a.departure;
+  const free=(q,bookings)=>valid(q)?units.filter(u=>(!q.city||q.city===u.city)&&u.capacity>=q.guests&&!bookings.some(b=>b.unit===u.id&&overlaps(b,q))).sort((a,b)=>a.rate-b.rate):[];
+  const date=s=>{const [y,m,d]=s.split('-');return Number(d)+'. '+Number(m)+'. '+y+'.';};
+  const money=n=>new Intl.NumberFormat('de-DE').format(n)+' €';
+  const nightText=n=>n+' '+(n%10===1&&n%100!==11?'noć':'noći');
+  const range=q=>date(q.arrival)+' – '+date(q.departure);
+  const offer=(u,q)=>'Poštovani, za traženi boravak ('+range(q)+') možemo Vam ponuditi smještaj „'+u.name+'” u mjestu '+u.city+'. Broj osoba: '+q.guests+'. Ukupna cijena za '+nightText(nights(q))+' je '+money(u.rate*nights(q))+'. Javite nam da li želite da potvrdite rezervaciju.';
+  function commit(list,u,q,guest){
+    if(!guest.trim()||guest.trim().length>65||!free(q,list).some(item=>item.id===u.id))return null;
+    return [...list,{unit:u.id,arrival:q.arrival,departure:q.departure,guests:q.guests,guest:guest.trim()}];
+  }
+  function cards(q,bookings){
+    const found=free(q,bookings);
+    return '<div class="summary"><div><small>Rezultat pretrage</small><h2>Slobodne jedinice ('+found.length+')</h2></div><p>'+(esc(q.city)||'Sva mjesta')+' · '+range(q)+'</p></div>'+
+      (found.map(u=>'<article class="unit"><div><h3>'+u.name+'</h3><p>'+u.area+' · '+u.city+' · do '+u.capacity+' osoba</p></div><div class="availability"><span>Slobodno za cijeli boravak</span><div class="bars">'+Array(Math.min(10,nights(q))).fill('<i></i>').join('')+'</div></div><div class="price"><strong>'+money(u.rate*nights(q))+'</strong><span>'+money(u.rate)+' / noć</span></div><button class="outline" data-offer="'+u.id+'" aria-label="Otvori ponudu za '+u.name+'">Otvori ponudu</button></article>').join('')||'<div class="empty">Nema slobodnih jedinica. Promijeni datume, mjesto ili broj gostiju.</div>');
+  }
+  function detail(u,q){
+    return '<small>Ponuda za gosta</small><h2>'+u.name+'</h2><p>'+u.area+' · '+range(q)+' · '+q.guests+' os.</p><div class="bill"><span>'+nightText(nights(q))+' × '+money(u.rate)+'</span><strong>'+money(nights(q)*u.rate)+'</strong></div><label>Poruka za gosta<textarea rows="4" id="msg" readonly>'+esc(offer(u,q))+'</textarea></label><button type="button" id="copy" class="outline">Kopiraj ponudu</button><span id="copy-result" role="status"></span><form id="confirmation"><label>Ime gosta<input maxlength="65" id="guest" placeholder="Npr. Ana Marković" required></label><p>Potvrdom zauzimaš ovaj termin.</p><button class="primary">Potvrdi rezervaciju</button></form>';
+  }
+  function ledger(list){
+    return list.slice().sort((a,b)=>a.arrival.localeCompare(b.arrival)).map(b=>{const u=units.find(item=>item.id===b.unit);return '<article class="unit ledger"><div><h3>'+u.name+'</h3><p>'+esc(b.guest)+' · '+u.city+' · '+b.guests+' os.</p></div><div>'+range(b)+'</div><strong>'+money(nights(b)*u.rate)+'</strong></article>';}).join('')||'<div class="empty">Nema rezervacija.</div>';
+  }
+  return {units,example,seed,free,valid,commit,cards,detail,ledger,overlaps,nights,offer};
+}
+function startApp(model) {
+  const el=id=>document.getElementById(id);
+  const storageKey='slobodan-termin-v1';
+  let memory=model.seed.slice(), hasStorage=true, query={...model.example};
+  const initialSource='<!doctype html>\n'+document.documentElement.outerHTML;
+  try {localStorage.getItem(storageKey);}catch {hasStorage=false;el('memory-warning').textContent='Ovaj pregled čuva izmjene do zatvaranja stranice. Preuzmi aplikaciju za lokalnu evidenciju.';el('memory-warning').hidden=false;}
+  function bookings() {
+    if(!hasStorage)return memory;
+    const raw=localStorage.getItem(storageKey);
+    if(raw===null)return model.seed.slice();
+    const list=JSON.parse(raw);
+    if(!Array.isArray(list)||!list.every(b=>model.valid(b)&&model.units.some(u=>u.id===b.unit&&u.capacity>=b.guests)&&typeof b.guest==='string'&&b.guest.trim()))throw Error('Evidencija nije ispravna.');
+    return list;
+  }
+  function save(list){if(hasStorage)localStorage.setItem(storageKey,JSON.stringify(list));else memory=list;}
+  function change(fn){return hasStorage&&navigator.locks?navigator.locks.request(storageKey,fn):Promise.resolve().then(fn);}
+  function notice(text){el('notice').textContent=text;el('notice').hidden=false;}
+  function render(){
+    try{const list=bookings();el('results').innerHTML=model.cards(query,list);el('ledger').innerHTML=model.ledger(list);}
+    catch{el('results').textContent='Evidencija se ne može učitati. Provjeri dozvole ili vrati početne demo podatke.';el('ledger').textContent=el('results').textContent;}
+  }
+  function showLedger(show){
+    el('bookings').hidden=!show;el('search').hidden=show;
+    el('search-tab').removeAttribute('aria-current');el('ledger-tab').removeAttribute('aria-current');
+    el(show?'ledger-tab':'search-tab').setAttribute('aria-current','page');render();
+  }
+  function example(){
+    query={...model.example};for(const k of Object.keys(query))el(k).value=query[k];
+    el('invalid').hidden=true;el('notice').hidden=true;showLedger(false);
+  }
+  el('filters').onsubmit=e=>{
+    e.preventDefault();const q={city:el('city').value,arrival:el('arrival').value,departure:el('departure').value,guests:Number(el('guests').value)};
+    el('invalid').hidden=model.valid(q);if(!el('invalid').hidden)return;
+    el('notice').hidden=true;query=q;render();
+  };
+  function openOffer(u){
+    const stay={...query};el('detail').innerHTML=model.detail(u,stay);el('modal').showModal();
+    el('copy').onclick=async()=>{
+      const msg=el('msg');
+      try{await navigator.clipboard.writeText(msg.value);el('copy-result').textContent='Ponuda je kopirana.';}
+      catch{msg.focus();msg.select();let ok=false;try{ok=document.execCommand('copy');}catch{}el('copy-result').textContent=ok?'Ponuda je kopirana.':'Označeno za ručno kopiranje.';}
+    };
+    el('guest').oninput=()=>el('guest').setCustomValidity('');
+    el('confirmation').onsubmit=async e=>{
+      e.preventDefault();const name=el('guest').value.trim();
+      if(!name){el('guest').setCustomValidity('Upiši ime gosta.');el('guest').reportValidity();return;}
+      try{
+        const saved=await change(()=>{const updated=model.commit(bookings(),u,stay,name);if(!updated)return false;save(updated);return true;});
+        el('modal').close();render();notice(saved?'Rezervacija je potvrđena. '+u.name+' je upisan u evidenciju.':'Termin je u međuvremenu zauzet. Pretraga je osvježena.');
+      }catch{el('copy-result').textContent='Upis nije uspio. Provjeri dozvolu za čuvanje podataka.';}
+    };
+  }
+  el('results').onclick=e=>{const button=e.target.closest('[data-offer]');if(button)openOffer(model.units.find(u=>u.id===button.dataset.offer));};
+  el('example').onclick=example;el('search-tab').onclick=()=>showLedger(false);el('ledger-tab').onclick=()=>showLedger(true);
+  el('close').onclick=()=>el('modal').close();
+  el('restore').onclick=()=>el('reset-dialog').showModal();el('keep').onclick=()=>el('reset-dialog').close();
+  el('reset').onclick=async()=>{try{await change(()=>save(model.seed.slice()));example();notice('Početni demo podaci su vraćeni.');}catch{notice('Podaci nijesu vraćeni. Provjeri lokalnu memoriju.');}el('reset-dialog').close();};
+  el('download').onclick=()=>{const url=URL.createObjectURL(new Blob([initialSource],{type:'text/html;charset=utf-8'}));const link=document.createElement('a');link.href=url;link.download='index.html';link.click();setTimeout(()=>URL.revokeObjectURL(url),5000);};
+  window.addEventListener('storage',e=>{if(!e.key||e.key===storageKey)render();});
+  render();
+}
+startApp(createModel(data));
+</script></body></html>
